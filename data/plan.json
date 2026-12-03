@@ -344,7 +344,8 @@
         "edward"
        ],
        "title": "Mappe abgeben",
-       "text": "Eine Mappe bei Unterrichtsbeginn, Anhang A bis F dabei, binden mit Frau Stalder"
+       "text": "Eine Mappe bei Unterrichtsbeginn, Anhang A bis F dabei, binden mit Frau Stalder",
+       "done": true
       },
       {
        "who": "vlad",
@@ -417,7 +418,8 @@
       {
        "who": "vlad",
        "title": "Material sichten und schneiden",
-       "text": "Clips nach 05_Demo_Video, Trailer v3 mit echtem Bild"
+       "text": "Clips nach 05_Demo_Video, Trailer v3 mit echtem Bild",
+       "done": true
       },
       {
        "who": "vlad",
@@ -432,7 +434,8 @@
       {
        "who": "edward",
        "title": "Gewicht und Renderings",
-       "text": "Gerät wiegen für A-14, CAD-Renderings für die Folien"
+       "text": "Gerät wiegen für A-14, CAD-Renderings für die Folien",
+       "done": true
       },
       {
        "who": [
@@ -456,7 +459,7 @@
    "date": "2026-12-08",
    "title": "PPT bauen",
    "kind": "lesson",
-   "note": "Deck und Sprechkarten sind seit 26.11. gebaut, heute wird geübt: einmal im PowerPoint öffnen, Zeiten stoppen, Karten schneiden",
+   "note": "Deck v2 und Sprechkarten v2 sind seit 02.12. gebaut (14:45 Vortrag), heute wird geübt: PowerPoint und Film am Schul-PC testen, Zeiten stoppen, Karten v2 schneiden",
    "blocks": [
     {
      "n": 1,
@@ -482,7 +485,12 @@
       {
        "who": "vlad",
        "title": "PowerPoint einmal öffnen",
-       "text": "Auf einem Rechner mit PowerPoint: starten die Klick-Animationen und die Notizen?"
+       "text": "Auf einem Rechner mit PowerPoint: starten Animationen, Film mit Ton und Notizen?"
+      },
+      {
+       "who": "vlad",
+       "title": "Firmware auf alle Geräte flashen",
+       "text": "Neueste Fassung vom 01.12., sonst funken alte und neue Geräte nicht"
       }
      ]
     },
@@ -542,7 +550,7 @@
       {
        "who": "vlad",
        "title": "Sprechkarten schneiden",
-       "text": "Sprechkarten_Gruppe22_27.11.2026.pdf drucken, an den Strichellinien schneiden"
+       "text": "Sprechkarten_Gruppe22_v2.pdf drucken, an den Strichellinien schneiden"
       }
      ]
     }
