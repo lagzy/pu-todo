@@ -1,6 +1,6 @@
 {
  "schema": "pu-todo/2",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Aufgaben aus STATUS.md, Pendenzenliste v5 und Kuchenverkauf-Plan; Zuteilung nach Rolle. Jede Aufgabe: Titel (was tun) und ein Satz mit den konkreten Punkten. Abgabe-Woche nach den Infos von Frau Stalder, Lektion 24.11.2026.",
  "schedule": {
   "weekday": "Dienstag",
@@ -459,7 +459,7 @@
    "date": "2026-12-08",
    "title": "PPT bauen",
    "kind": "lesson",
-   "note": "Deck v2 und Sprechkarten v2 sind seit 02.12. gebaut (14:45 Vortrag), heute wird geübt: PowerPoint und Film am Schul-PC testen, Zeiten stoppen, Karten v2 schneiden",
+   "note": "Deck v2 und Sprechkarten v2 sind seit 02.12. gebaut (14:45 Vortrag). Heute: Geräte flashen, zwei Testspiele mit Rückmeldung (A-18), PowerPoint und Film am Schul-PC testen, Zeiten stoppen, Karten schneiden",
    "blocks": [
     {
      "n": 1,
@@ -498,7 +498,7 @@
      "n": 2,
      "start": "14:30",
      "end": "15:30",
-     "title": "Bauen",
+     "title": "Bauen und Testspiele",
      "tasks": [
       {
        "who": "vlad",
@@ -523,6 +523,29 @@
        "title": "Sprechkarten schreiben",
        "text": "Eine Karte pro eigener Folie",
        "done": true
+      },
+      {
+       "who": [
+        "vlad",
+        "dorian",
+        "edward"
+       ],
+       "title": "Testspiel 1: Klassisch",
+       "text": "Zwei Geräte, zwei Spieler aus der Klasse, 10 Minuten; Rückmeldung notieren"
+      },
+      {
+       "who": [
+        "vlad",
+        "dorian",
+        "edward"
+       ],
+       "title": "Testspiel 2: Zeitdruck",
+       "text": "Zweite Runde mit anderem Modus; was war unklar, was hat Spass gemacht?"
+      },
+      {
+       "who": "vlad",
+       "title": "Protokoll ausfüllen",
+       "text": "Beide Spiele ins Testspiel-Protokoll, je zwei Sätze pro Person"
       }
      ]
     },
@@ -549,8 +572,8 @@
       },
       {
        "who": "vlad",
-       "title": "Sprechkarten schneiden",
-       "text": "Sprechkarten_Gruppe22_v2.pdf drucken, an den Strichellinien schneiden"
+       "title": "Karten schneiden",
+       "text": "Handkarten (3 pro Person) oder Karten v2 drucken und schneiden"
       }
      ]
     }
@@ -558,8 +581,13 @@
    "prep": [
     {
      "who": "vlad",
-     "title": "Karten und Deck ausdrucken",
-     "text": "Vortragsmodus auf dem Laptop testen, Film mit Ton"
+     "title": "Karten und Deck drucken",
+     "text": "PPTX vorher einmal mit PowerPoint öffnen, Film mit Ton prüfen"
+    },
+    {
+     "who": "vlad",
+     "title": "Testspiel-Protokoll drucken",
+     "text": "Testspiel_Protokoll_Gruppe22_26.11.2026.docx, ein Blatt"
     }
    ],
    "prepLabel": "vor Dienstag"
