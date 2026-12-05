@@ -1,6 +1,6 @@
 {
  "schema": "pu-todo/2",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "Aufgaben aus STATUS.md, Pendenzenliste v5 und Kuchenverkauf-Plan; Zuteilung nach Rolle. Jede Aufgabe: Titel (was tun) und ein Satz mit den konkreten Punkten. Abgabe-Woche nach den Infos von Frau Stalder, Lektion 24.11.2026.",
  "schedule": {
   "weekday": "Dienstag",
@@ -457,40 +457,30 @@
   },
   {
    "date": "2026-12-08",
-   "title": "PPT bauen",
+   "title": "Testspiele und Probe",
    "kind": "lesson",
-   "note": "Deck v2 und Sprechkarten v2 sind seit 02.12. gebaut (14:45 Vortrag). Heute: Geräte flashen, zwei Testspiele mit Rückmeldung (A-18), PowerPoint und Film am Schul-PC testen, Zeiten stoppen, Karten schneiden",
+   "note": "Letzte Lektion vor der Präsentation: Firmware auf alle Geräte, zwei Testspiele mit Rückmeldung (A-18), Deck und Film am Schul-PC mit Ton prüfen, Durchlauf mit Stoppuhr",
    "blocks": [
     {
      "n": 1,
      "start": "13:30",
      "end": "14:30",
-     "title": "Inhalte",
+     "title": "Vorbereitung",
      "tasks": [
-      {
-       "who": "vlad",
-       "title": "Projektidee, Firmware, Dossier",
-       "text": "Je Folie zwei Sätze, aus dem Dossier"
-      },
-      {
-       "who": "edward",
-       "title": "Gehäuse und Kosten",
-       "text": "Rendering, Teile für 27.21 CHF"
-      },
-      {
-       "who": "dorian",
-       "title": "Regeln und vier Modi",
-       "text": "Eine Folie pro Modus"
-      },
-      {
-       "who": "vlad",
-       "title": "PowerPoint einmal öffnen",
-       "text": "Auf einem Rechner mit PowerPoint: starten Animationen, Film mit Ton und Notizen?"
-      },
       {
        "who": "vlad",
        "title": "Firmware auf alle Geräte flashen",
        "text": "Neueste Fassung vom 01.12., sonst funken alte und neue Geräte nicht"
+      },
+      {
+       "who": "vlad",
+       "title": "PowerPoint und Film am Schul-PC öffnen",
+       "text": "Animationen, Trailer mit Ton, Notizen prüfen; Reserve-PDF daneben"
+      },
+      {
+       "who": "dorian",
+       "title": "Handkarten schneiden",
+       "text": "Drei Karten pro Person, ein Satz Karten v2 zum Üben"
       }
      ]
     },
@@ -498,32 +488,8 @@
      "n": 2,
      "start": "14:30",
      "end": "15:30",
-     "title": "Bauen und Testspiele",
+     "title": "Testspiele",
      "tasks": [
-      {
-       "who": "vlad",
-       "title": "Folien bauen",
-       "text": "SLIDES in _src/build.py, dann neu bauen",
-       "done": true
-      },
-      {
-       "who": "vlad",
-       "title": "Bilder einsetzen",
-       "text": "Aus Dossier/bilder und Spielregeln/diagrams",
-       "done": true
-      },
-      {
-       "who": "edward",
-       "title": "Renderings einsetzen",
-       "text": "CAD mit weissem Hintergrund",
-       "done": true
-      },
-      {
-       "who": "dorian",
-       "title": "Sprechkarten schreiben",
-       "text": "Eine Karte pro eigener Folie",
-       "done": true
-      },
       {
        "who": [
         "vlad",
@@ -566,14 +532,8 @@
       },
       {
        "who": "vlad",
-       "title": "Vorschau prüfen",
-       "text": "check.py grün, PDF ansehen",
-       "done": true
-      },
-      {
-       "who": "vlad",
-       "title": "Karten schneiden",
-       "text": "Handkarten (3 pro Person) oder Karten v2 drucken und schneiden"
+       "title": "Fragen üben",
+       "text": "Fragerunde-Blatt: 25 Fragen, jede Person ihre Antworten"
       }
      ]
     }
@@ -581,8 +541,8 @@
    "prep": [
     {
      "who": "vlad",
-     "title": "Karten und Deck drucken",
-     "text": "PPTX vorher einmal mit PowerPoint öffnen, Film mit Ton prüfen"
+     "title": "Karten und Fragerunde drucken",
+     "text": "Handkarten 5 Seiten A4, Fragerunde-Blatt drei Mal, je 2 Seiten"
     },
     {
      "who": "vlad",
@@ -665,7 +625,20 @@
       }
      ]
     }
-   ]
+   ],
+   "prep": [
+    {
+     "who": "edward",
+     "title": "Akkus laden",
+     "text": "Alle Geräte voll laden, Ladekabel mitnehmen"
+    },
+    {
+     "who": "vlad",
+     "title": "Backup mitnehmen",
+     "text": "PPTX, Reserve-PDF und Trailer v3 als Dateien auf einem USB-Stick"
+    }
+   ],
+   "prepLabel": "vor Dienstag"
   }
  ]
 }
