@@ -541,8 +541,13 @@
    "prep": [
     {
      "who": "edward",
+     "title": "Akku und Ladeplatine einbauen",
+     "text": "TP4056 und 18650 einbauen, sonst bleiben A-10 (2 h) und A-11 (USB-C) nur teilweise"
+    },
+    {
+     "who": "edward",
      "title": "Akkus laden",
-     "text": "Alle Geräte bis Dienstag voll laden, Ladekabel mitnehmen"
+     "text": "Alle Geräte mit eingebautem Akku bis Dienstag voll laden, Ladekabel mitnehmen"
     },
     {
      "who": "vlad",
