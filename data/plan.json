@@ -1,6 +1,6 @@
 {
  "schema": "pu-todo/2",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Aufgaben aus STATUS.md, Pendenzenliste v5 und Kuchenverkauf-Plan; Zuteilung nach Rolle. Jede Aufgabe: Titel (was tun) und ein Satz mit den konkreten Punkten. Abgabe-Woche nach den Infos von Frau Stalder, Lektion 24.11.2026.",
  "schedule": {
   "weekday": "Dienstag",
@@ -528,7 +528,7 @@
         "edward"
        ],
        "title": "Durchlauf",
-       "text": "Ganz durch, Zeit stoppen"
+       "text": "Zwei Läufe mit dem Stoppuhr-Blatt, Soll 14:45; Lauf 1 mit Karten, Lauf 2 ohne"
       },
       {
        "who": "vlad",
@@ -543,6 +543,11 @@
      "who": "vlad",
      "title": "Karten und Fragerunde drucken",
      "text": "Handkarten 5 Seiten A4, Fragerunde-Blatt drei Mal, je 2 Seiten"
+    },
+    {
+     "who": "vlad",
+     "title": "Stoppuhr-Blatt drucken",
+     "text": "Probelauf_Stoppuhr_Gruppe22.pdf, eine Seite A4; dazu eine Stoppuhr oder das Handy"
     },
     {
      "who": "vlad",
