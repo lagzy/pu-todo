@@ -459,7 +459,7 @@
    "date": "2026-12-08",
    "title": "Testspiele und Probe",
    "kind": "lesson",
-   "note": "Letzte Lektion vor der Präsentation: Firmware auf alle Geräte, zwei Testspiele mit Rückmeldung (A-18), Deck und Film am Schul-PC mit Ton prüfen, Durchlauf mit Stoppuhr",
+   "note": "Ausgefallen: Der 08.12.2026 war Mariä Empfängnis, ein gesetzlicher Feiertag im Kanton Luzern, die Lektion fand nicht statt. Geplant waren Firmware flashen, zwei Testspiele mit Rückmeldung (A-18), Deck und Film am Schul-PC mit Ton prüfen und der Durchlauf mit Stoppuhr; Testspiele und Durchlauf stehen noch aus",
    "blocks": [
     {
      "n": 1,
@@ -646,6 +646,20 @@
      "who": "edward",
      "title": "Akkus laden",
      "text": "Alle Geräte voll laden, Ladekabel mitnehmen"
+    },
+    {
+     "who": "vlad",
+     "title": "Firmware auf alle Geräte flashen",
+     "text": "Neueste Fassung vom 01.12. auf alle vier Geräte, sonst funken sie nicht zusammen"
+    },
+    {
+     "who": [
+      "vlad",
+      "dorian",
+      "edward"
+     ],
+     "title": "Zu Hause zweimal ganz durchproben",
+     "text": "Deck und Karten mit Stoppuhr, Ziel 14:45; Fragen aus dem Fragerunde-Blatt üben"
     },
     {
      "who": "vlad",
